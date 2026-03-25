@@ -471,6 +471,7 @@ language governing permissions and limitations under the License. -->
             <artifactId>nifi-groovyx-nar</artifactId>
             <version>1.15.3</version>
             <type>nar</type>
+            <classifier>jsonschema</classifier>
         </dependency>
         <dependency>
             <groupId>org.apache.nifi</groupId>

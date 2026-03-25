@@ -70,5 +70,17 @@
             <scope>runtime</scope>
         </dependency>
     </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.nifi</groupId>
+                <artifactId>nifi-nar-maven-plugin</artifactId>
+                <configuration>
+                    <classifier>jsonschema</classifier>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
 </project>
 
